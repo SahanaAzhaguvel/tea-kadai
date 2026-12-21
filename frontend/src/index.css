@@ -1,0 +1,15 @@
+*{
+  box-sizing: border-box;
+}
+
+body{
+  margin: 0;
+  font-family: system-ui, apple-system, sans-serif;
+  background-color: #fffaf3;
+  color: #333;
+}
+
+a{
+  text-decoration: none;
+  color: inherit;
+}

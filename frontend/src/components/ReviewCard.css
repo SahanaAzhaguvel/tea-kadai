@@ -1,0 +1,22 @@
+.review-card {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  padding: 20px;
+}
+
+.review-stars {
+  color: #f5b301;
+  margin-bottom: 8px;
+}
+
+.review-comment {
+  color: #555;
+  font-style: italic;
+}
+
+.review-name {
+  margin-top: 12px;
+  font-weight: 600;
+  color: #5c3d21;
+}

@@ -1,0 +1,65 @@
+.menu-card {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.menu-card-img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  display: block;
+}
+
+.menu-card-body {
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.menu-card-body h3 {
+  margin: 0 0 4px;
+  color: #5c3d21;
+}
+
+.menu-card-desc {
+  font-size: 0.85rem;
+  color: #666;
+  margin: 4px 0;
+}
+
+.menu-card-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: auto;       /* pushes the price and button to the bottom of every card */
+  padding-top: 12px;
+}
+
+.menu-card-price {
+  font-weight: bold;
+  color: #5c3d21;
+}
+
+.menu-card-btn {
+  background-color: #8b5e34;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+
+.menu-card-btn:hover {
+  background-color: #5c3d21;
+}
+
+.menu-card-btn:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}

@@ -1,0 +1,55 @@
+.feedback-form {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  padding: 20px;
+  max-width: 420px;
+}
+
+.feedback-form h3 {
+  margin-top: 0;
+  color: #5c3d21;
+}
+
+.feedback-form input,
+.feedback-form textarea {
+  width: 100%;
+  padding: 8px 10px;
+  margin-bottom: 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-family: inherit;
+}
+
+.feedback-form label {
+  display: block;
+  margin-bottom: 12px;
+  font-size: 0.9rem;
+}
+
+.feedback-form select {
+  margin-left: 8px;
+  padding: 4px 8px;
+}
+
+.feedback-status {
+  color: #38a169;
+  font-size: 0.9rem;
+}
+
+.feedback-form button {
+  background-color: #8b5e34;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.feedback-form button:hover {
+  background-color: #5c3d21;
+}
+
+.feedback-form button:disabled {
+  background-color: #ccc;
+}

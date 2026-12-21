@@ -1,0 +1,50 @@
+.home-hero {
+  height: 60vh;
+  background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+    url('/images/hero.jpg');
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+}
+.home-hero-content h1{
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+.home-hero-content p{
+    font-size: 1.1rem;
+    margin-bottom: 20px;
+}
+
+.home-hero-btn {
+    display: inline-block;
+    background-color: #8b5e34;
+    color: white;
+    padding: 12px 26px;
+    border-radius: 6px;
+    font-weight: 600;
+}
+
+.home-hero-btn:hover{
+    background-color: #5c3d21;
+}
+
+.home-about{
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 50px 24px;
+    text-align: center;
+}
+
+.home-about h2{
+    color: #5c3d21;
+    margin-bottom: 12px;
+}
+.home-about p{
+    color: #666;
+    line-height: 1.6;
+}

@@ -1,0 +1,21 @@
+.contact-page {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 40px 24px;
+}
+
+.contact-page h1 {
+  color: #5c3d21;
+  margin-bottom: 20px;
+}
+
+.contact-card {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  padding: 24px;
+}
+
+.contact-card p {
+  margin: 12px 0;
+}

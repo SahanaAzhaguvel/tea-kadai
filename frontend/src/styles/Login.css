@@ -1,0 +1,44 @@
+.auth-page {
+  max-width: 380px;
+  margin: 0 auto;
+  padding: 70px 24px;
+}
+
+.auth-page h1 {
+  color: #5c3d21;
+  margin-bottom: 20px;
+}
+
+.auth-form {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  padding: 24px;
+}
+
+.auth-form input {
+  width: 100%;
+  padding: 10px 12px;
+  margin-bottom: 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}
+
+.auth-form button {
+  width: 100%;
+  background-color: #8b5e34;
+  color: white;
+  border: none;
+  padding: 11px;
+  border-radius: 6px;
+}
+
+.auth-form button:hover {
+  background-color: #5c3d21;
+}
+
+.auth-switch {
+  text-align: center;
+  font-size: 0.85rem;
+  margin-top: 16px;
+}
